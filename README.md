@@ -2,7 +2,7 @@
 
 Esse projeto é uma aplicação web responsiva que eu desenvolvi usando React para o frontend e Tailwind CSS para a estilização, conectando direto com a API do backend. O sistema conta com login por token JWT, proteção de rotas e as operações completas de CRUD tanto para os itens quanto para os usuários. Para finalizar, toda a aplicação foi configurada e rodada dentro de containers isolados usando Docker e Docker Compose.
 
-## 🚀 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 * **Frontend:** React, Vite, Tailwind CSS, Axios.
 * **Backend (Mock):** Node.js, Express, CORS.
@@ -10,7 +10,7 @@ Esse projeto é uma aplicação web responsiva que eu desenvolvi usando React pa
 
 ---
 
-## 📦 Como Executar a Aplicação Completa
+##  Como Executar a Aplicação Completa
 
 Toda a infraestrutura do projeto foi configurada para subir automaticamente.
 
